@@ -5,15 +5,22 @@
 #include <stdbool.h>
 #include "robot_control.h"
 
-/* 电机抽象接口
- * 
- * 此文件封装了具体的 HAL 调用，在 CubeMX 生成代码后，
- * 只需要在此文件内部实现底层 PWM/GPIO 配置即可。
- * 上层 robot_control.c 完全不感知具体硬件。
+/* 麦克纳姆轮 — 4个独立电机
+ *
+ * 布局（俯视图）：
+ *     FL  ┌────┐  FR
+ *        ╱      ╲
+ *        ╲      ╱
+ *     RL  └────┘  RR
+ *
+ * FL: 前左  — 45° 辊轮方向 ↙
+ * FR: 前右  — 45° 辊轮方向 ↘
+ * RL: 后左  — 45° 辊轮方向 ↖
+ * RR: 后右  — 45° 辊轮方向 ↗
  */
 
 void    Motor_Init(void);
-void    Motor_SetSpeed(int16_t left_speed, int16_t right_speed);
+void    Motor_SetSpeed(int16_t fl, int16_t fr, int16_t rl, int16_t rr);
 void    Motor_SetCollector(bool on);
 void    Motor_Stop(void);
 void    Motor_ApplyCommand(const MotorCommand_t *cmd);

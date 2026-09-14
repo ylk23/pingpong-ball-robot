@@ -4,8 +4,8 @@
 static const RobotConfig_t DEFAULT_CONFIG = {
     .align_threshold   = 20,       /* cx 偏差 < 20 认为已居中 */
     .area_approach     = 2000,     /* 面积 > 2000 认为足够近 */
-    .search_speed      = 200,      /* 搜索旋转速度 */
-    .align_speed       = 300,      /* 对准转向速度 */
+    .search_speed      = 300,      /* 搜索旋转速度 */
+    .align_speed       = 250,      /* 对准横移速度 */
     .approach_speed    = 400       /* 前进速度 */
 };
 
@@ -51,7 +51,6 @@ void Robot_Update(RobotController_t *ctrl, uint32_t tick_ms, bool obstacle_detec
     switch (ctrl->state)
     {
     case ROBOT_SEARCH:
-        /* 有球 -> 开始对准 */
         if (ctrl->ball.valid && ctrl->ball.status == 1)
             change_state(ctrl, ROBOT_ALIGN, tick_ms);
         break;
@@ -77,7 +76,6 @@ void Robot_Update(RobotController_t *ctrl, uint32_t tick_ms, bool obstacle_detec
         break;
 
     case ROBOT_COMM_LOST:
-        /* 收到有效数据后自动恢复 */
         if (ctrl->ball.valid) {
             if (ctrl->ball.status == 1)
                 change_state(ctrl, ROBOT_ALIGN, tick_ms);
@@ -87,61 +85,78 @@ void Robot_Update(RobotController_t *ctrl, uint32_t tick_ms, bool obstacle_detec
         break;
 
     case ROBOT_OBSTACLE:
-        /* 障碍物消失后回到搜索 */
         change_state(ctrl, ROBOT_SEARCH, tick_ms);
         break;
     }
 }
 
+/* ============================================================
+ * 麦克纳姆轮运动学
+ *
+ * 四个轮子的速度由三个运动分量合成:
+ *   FL =  Vx + Vy + Wz
+ *   FR =  Vx - Vy - Wz
+ *   RL =  Vx - Vy + Wz
+ *   RR =  Vx + Vy - Wz
+ *
+ *   Vx: 前后速度 (+前进)
+ *   Vy: 左右速度 (+右移)
+ *   Wz: 旋转速度 (+顺时针)
+ * ============================================================ */
+
+static void mecanum_calc(int16_t vx, int16_t vy, int16_t wz, MotorCommand_t *cmd)
+{
+    cmd->fl_speed =  vx + vy + wz;
+    cmd->fr_speed =  vx - vy - wz;
+    cmd->rl_speed =  vx - vy + wz;
+    cmd->rr_speed =  vx + vy - wz;
+}
+
 void Robot_GetCommand(const RobotController_t *ctrl, MotorCommand_t *cmd)
 {
-    cmd->left_speed  = 0;
-    cmd->right_speed = 0;
+    cmd->fl_speed = 0;
+    cmd->fr_speed = 0;
+    cmd->rl_speed = 0;
+    cmd->rr_speed = 0;
     cmd->collector_on = false;
 
     switch (ctrl->state)
     {
     case ROBOT_SEARCH:
-        /* 原地旋转搜索 */
-        cmd->left_speed  =  ctrl->config.search_speed;
-        cmd->right_speed = -ctrl->config.search_speed;
+        /* 原地旋转搜索 (Vx=0, Vy=0, Wz=search_speed) */
+        mecanum_calc(0, 0, ctrl->config.search_speed, cmd);
         break;
 
     case ROBOT_ALIGN: {
-        /* 根据 cx 偏差计算转向 */
-        int16_t center = IMG_WIDTH / 2;         /* 160 */
+        /* 根据 cx 偏差计算横移方向 + 同时前进 */
+        int16_t center = IMG_WIDTH / 2;
         int16_t error  = (int16_t)ctrl->ball.cx - center;
 
+        int16_t vy = 0;
         if (error > (int16_t)ctrl->config.align_threshold) {
-            /* 球偏右 -> 右转 */
-            cmd->left_speed  =  ctrl->config.align_speed;
-            cmd->right_speed = -ctrl->config.align_speed;
+            vy =  ctrl->config.align_speed;   /* 球偏右 -> 右移 */
         } else if (error < -(int16_t)ctrl->config.align_threshold) {
-            /* 球偏左 -> 左转 */
-            cmd->left_speed  = -ctrl->config.align_speed;
-            cmd->right_speed =  ctrl->config.align_speed;
-        } else {
-            /* 已居中 -> 前进 */
-            cmd->left_speed  = ctrl->config.approach_speed;
-            cmd->right_speed = ctrl->config.approach_speed;
+            vy = -ctrl->config.align_speed;   /* 球偏左 -> 左移 */
         }
+        /* cx 在阈值内时 vy=0, 仅前进 */
+        mecanum_calc(ctrl->config.approach_speed, vy, 0, cmd);
         break;
     }
 
     case ROBOT_APPROACH:
-        cmd->left_speed  = ctrl->config.approach_speed;
-        cmd->right_speed = ctrl->config.approach_speed;
+        /* 直行前进 */
+        mecanum_calc(ctrl->config.approach_speed, 0, 0, cmd);
         break;
 
     case ROBOT_COLLECT:
-        cmd->left_speed  = ctrl->config.approach_speed / 2;
-        cmd->right_speed = ctrl->config.approach_speed / 2;
+        /* 减速前进 + 启动收集 */
+        mecanum_calc(ctrl->config.approach_speed / 2, 0, 0, cmd);
         cmd->collector_on = true;
         break;
 
     case ROBOT_COMM_LOST:
     case ROBOT_OBSTACLE:
-        /* 停车 */
+        /* 四轮全部停车 */
         break;
     }
 }

@@ -7,18 +7,27 @@
 
 /* 机器人状态 */
 typedef enum {
-    ROBOT_SEARCH = 0,       /* 未检测到球，原地搜索 */
-    ROBOT_ALIGN,            /* 检测到球，左右对准 */
+    ROBOT_SEARCH = 0,       /* 未检测到球，原地旋转搜索 */
+    ROBOT_ALIGN,            /* 检测到球，左右/横向对准 */
     ROBOT_APPROACH,         /* 对准后前进接近 */
     ROBOT_COLLECT,          /* 到达球附近，启动收集 */
     ROBOT_COMM_LOST,        /* 通信中断，停车等待 */
     ROBOT_OBSTACLE          /* 避障中 */
 } RobotState_t;
 
-/* 运动指令 */
+/* 运动指令 — 麦克纳姆轮四轮独立控制
+ *
+ * 布局（俯视图）：
+ *     FL  ┌────┐  FR
+ *        ╱      ╲
+ *        ╲      ╱
+ *     RL  └────┘  RR
+ */
 typedef struct {
-    int16_t left_speed;     /* 左轮速度: 正=前进, 负=后退 */
-    int16_t right_speed;    /* 右轮速度 */
+    int16_t fl_speed;       /* 前左轮 */
+    int16_t fr_speed;       /* 前右轮 */
+    int16_t rl_speed;       /* 后左轮 */
+    int16_t rr_speed;       /* 后右轮 */
     bool    collector_on;   /* 收集机构 */
 } MotorCommand_t;
 
@@ -27,7 +36,7 @@ typedef struct {
     uint16_t align_threshold;   /* cx 偏差阈值，<此值认为已对准 */
     uint16_t area_approach;     /* 面积 > 此值认为已到达球前 */
     int16_t  search_speed;      /* 搜索时旋转速度 */
-    int16_t  align_speed;       /* 对准时最大转向速度 */
+    int16_t  align_speed;       /* 对准时横向移动速度 */
     int16_t  approach_speed;    /* 前进速度 */
 } RobotConfig_t;
 
