@@ -1,0 +1,28 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# STM32
+stm32/Debug/
+stm32/Release/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+
+# OS
+Thumbs.db
+.DS_Store
