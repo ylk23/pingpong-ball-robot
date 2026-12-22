@@ -1,0 +1,3526 @@
+{
+  "classes": [
+    "white",
+    "orange"
+  ],
+  "images": {
+    "ball_20261217_142653_921_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 170.8,
+          "y": 147.4
+        },
+        {
+          "cls": "white",
+          "x": 176.5,
+          "y": 88.0
+        },
+        {
+          "cls": "white",
+          "x": 214.8,
+          "y": 89.0
+        },
+        {
+          "cls": "white",
+          "x": 136.8,
+          "y": 92.5
+        },
+        {
+          "cls": "white",
+          "x": 255.4,
+          "y": 115.2
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142655_273_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 170.9,
+          "y": 147.5
+        },
+        {
+          "cls": "white",
+          "x": 176.3,
+          "y": 87.9
+        },
+        {
+          "cls": "white",
+          "x": 214.8,
+          "y": 89.0
+        },
+        {
+          "cls": "white",
+          "x": 136.7,
+          "y": 92.4
+        },
+        {
+          "cls": "white",
+          "x": 255.4,
+          "y": 115.2
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142656_624_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 147.3,
+          "y": 143.6
+        },
+        {
+          "cls": "white",
+          "x": 153.6,
+          "y": 85.9
+        },
+        {
+          "cls": "white",
+          "x": 191.8,
+          "y": 86.9
+        },
+        {
+          "cls": "white",
+          "x": 114.7,
+          "y": 91.1
+        },
+        {
+          "cls": "white",
+          "x": 231.9,
+          "y": 111.7
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142657_955_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 111.2,
+          "y": 140.1
+        },
+        {
+          "cls": "white",
+          "x": 79.4,
+          "y": 91.9
+        },
+        {
+          "cls": "white",
+          "x": 153.6,
+          "y": 84.9
+        },
+        {
+          "cls": "white",
+          "x": 193.1,
+          "y": 107.1
+        },
+        {
+          "cls": "white",
+          "x": 116.3,
+          "y": 85.5
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142659_308_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 238.9,
+          "y": 145.6
+        },
+        {
+          "cls": "white",
+          "x": 204.5,
+          "y": 92.0
+        },
+        {
+          "cls": "white",
+          "x": 242.3,
+          "y": 89.9
+        },
+        {
+          "cls": "white",
+          "x": 278.5,
+          "y": 93.2
+        },
+        {
+          "cls": "white",
+          "x": 317.0,
+          "y": 122.0
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142700_656_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 69.2,
+          "y": 142.4
+        },
+        {
+          "cls": "white",
+          "x": 74.5,
+          "y": 86.8
+        },
+        {
+          "cls": "white",
+          "x": 38.4,
+          "y": 95.1
+        },
+        {
+          "cls": "white",
+          "x": 110.9,
+          "y": 84.2
+        },
+        {
+          "cls": "white",
+          "x": 150.4,
+          "y": 105.2
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142702_013_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 163.1,
+          "y": 150.1
+        },
+        {
+          "cls": "white",
+          "x": 206.0,
+          "y": 88.0
+        },
+        {
+          "cls": "white",
+          "x": 166.7,
+          "y": 87.1
+        },
+        {
+          "cls": "white",
+          "x": 248.6,
+          "y": 114.8
+        },
+        {
+          "cls": "white",
+          "x": 126.9,
+          "y": 93.1
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142703_371_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 152.4,
+          "y": 182.4
+        },
+        {
+          "cls": "white",
+          "x": 112.8,
+          "y": 102.8
+        },
+        {
+          "cls": "white",
+          "x": 157.8,
+          "y": 95.0
+        },
+        {
+          "cls": "white",
+          "x": 201.3,
+          "y": 95.9
+        },
+        {
+          "cls": "white",
+          "x": 252.4,
+          "y": 128.9
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142704_721_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 152.4,
+          "y": 170.3
+        },
+        {
+          "cls": "white",
+          "x": 157.0,
+          "y": 94.0
+        },
+        {
+          "cls": "white",
+          "x": 246.1,
+          "y": 124.5
+        },
+        {
+          "cls": "white",
+          "x": 114.0,
+          "y": 100.8
+        },
+        {
+          "cls": "white",
+          "x": 198.5,
+          "y": 94.3
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142706_054_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 153.2,
+          "y": 153.6
+        },
+        {
+          "cls": "white",
+          "x": 156.5,
+          "y": 89.2
+        },
+        {
+          "cls": "white",
+          "x": 116.7,
+          "y": 95.1
+        },
+        {
+          "cls": "white",
+          "x": 196.3,
+          "y": 89.9
+        },
+        {
+          "cls": "white",
+          "x": 239.6,
+          "y": 116.1
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142707_381_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 154.9,
+          "y": 138.8
+        },
+        {
+          "cls": "white",
+          "x": 195.0,
+          "y": 85.0
+        },
+        {
+          "cls": "white",
+          "x": 120.5,
+          "y": 89.9
+        },
+        {
+          "cls": "white",
+          "x": 234.9,
+          "y": 108.5
+        },
+        {
+          "cls": "white",
+          "x": 157.6,
+          "y": 84.4
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142708_738_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 155.2,
+          "y": 138.8
+        },
+        {
+          "cls": "white",
+          "x": 158.0,
+          "y": 85.0
+        },
+        {
+          "cls": "white",
+          "x": 120.8,
+          "y": 90.5
+        },
+        {
+          "cls": "white",
+          "x": 195.5,
+          "y": 85.2
+        },
+        {
+          "cls": "white",
+          "x": 235.1,
+          "y": 108.5
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142710_087_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 162.1,
+          "y": 125.7
+        },
+        {
+          "cls": "white",
+          "x": 163.6,
+          "y": 82.9
+        },
+        {
+          "cls": "white",
+          "x": 233.2,
+          "y": 103.5
+        },
+        {
+          "cls": "white",
+          "x": 198.5,
+          "y": 83.6
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142711_420_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 164.4,
+          "y": 121.8
+        },
+        {
+          "cls": "white",
+          "x": 166.0,
+          "y": 81.0
+        },
+        {
+          "cls": "white",
+          "x": 132.5,
+          "y": 85.0
+        },
+        {
+          "cls": "white",
+          "x": 199.6,
+          "y": 81.9
+        },
+        {
+          "cls": "white",
+          "x": 233.3,
+          "y": 100.7
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142712_753_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 146.1,
+          "y": 120.1
+        },
+        {
+          "cls": "white",
+          "x": 148.5,
+          "y": 79.0
+        },
+        {
+          "cls": "white",
+          "x": 216.1,
+          "y": 98.2
+        },
+        {
+          "cls": "white",
+          "x": 114.7,
+          "y": 83.3
+        },
+        {
+          "cls": "white",
+          "x": 182.2,
+          "y": 79.5
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142714_087_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 59.5,
+          "y": 126.7
+        },
+        {
+          "cls": "white",
+          "x": 64.0,
+          "y": 83.0
+        },
+        {
+          "cls": "white",
+          "x": 97.5,
+          "y": 81.0
+        },
+        {
+          "cls": "white",
+          "x": 131.0,
+          "y": 97.7
+        },
+        {
+          "cls": "white",
+          "x": 32.3,
+          "y": 91.0
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142715_423_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 82.2,
+          "y": 126.0
+        },
+        {
+          "cls": "white",
+          "x": 154.7,
+          "y": 99.3
+        },
+        {
+          "cls": "white",
+          "x": 120.0,
+          "y": 81.3
+        },
+        {
+          "cls": "white",
+          "x": 85.7,
+          "y": 83.3
+        },
+        {
+          "cls": "white",
+          "x": 53.3,
+          "y": 89.7
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142716_769_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 182.1,
+          "y": 124.6
+        },
+        {
+          "cls": "white",
+          "x": 185.0,
+          "y": 82.0
+        },
+        {
+          "cls": "white",
+          "x": 150.3,
+          "y": 85.0
+        },
+        {
+          "cls": "white",
+          "x": 253.1,
+          "y": 103.8
+        },
+        {
+          "cls": "white",
+          "x": 219.4,
+          "y": 83.1
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142718_120_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 182.5,
+          "y": 125.1
+        },
+        {
+          "cls": "white",
+          "x": 186.0,
+          "y": 83.0
+        },
+        {
+          "cls": "white",
+          "x": 254.1,
+          "y": 104.8
+        },
+        {
+          "cls": "white",
+          "x": 151.4,
+          "y": 86.4
+        },
+        {
+          "cls": "white",
+          "x": 220.2,
+          "y": 84.5
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142719_482_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 182.5,
+          "y": 129.2
+        },
+        {
+          "cls": "white",
+          "x": 149.4,
+          "y": 85.7
+        },
+        {
+          "cls": "white",
+          "x": 185.5,
+          "y": 82.0
+        },
+        {
+          "cls": "white",
+          "x": 257.0,
+          "y": 106.1
+        },
+        {
+          "cls": "white",
+          "x": 220.7,
+          "y": 84.7
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142720_838_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 210.3,
+          "y": 154.4
+        },
+        {
+          "cls": "white",
+          "x": 209.6,
+          "y": 90.1
+        },
+        {
+          "cls": "white",
+          "x": 291.1,
+          "y": 120.8
+        },
+        {
+          "cls": "white",
+          "x": 170.4,
+          "y": 94.2
+        },
+        {
+          "cls": "white",
+          "x": 248.3,
+          "y": 92.4
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142722_169_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "white",
+          "x": 285.2,
+          "y": 115.5
+        },
+        {
+          "cls": "white",
+          "x": 245.6,
+          "y": 89.9
+        },
+        {
+          "cls": "white",
+          "x": 171.3,
+          "y": 91.2
+        },
+        {
+          "cls": "white",
+          "x": 209.1,
+          "y": 87.6
+        },
+        {
+          "cls": "orange",
+          "x": 209.7,
+          "y": 140.7
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142723_502_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 171.2,
+          "y": 127.2
+        },
+        {
+          "cls": "white",
+          "x": 209.6,
+          "y": 83.9
+        },
+        {
+          "cls": "white",
+          "x": 244.6,
+          "y": 104.6
+        },
+        {
+          "cls": "white",
+          "x": 139.5,
+          "y": 86.2
+        },
+        {
+          "cls": "white",
+          "x": 174.4,
+          "y": 82.4
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142724_839_venue500_e24ms.jpg": {
+      "balls": [],
+      "verified": true
+    },
+    "ball_20261217_142726_185_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 106.9,
+          "y": 131.2
+        },
+        {
+          "cls": "white",
+          "x": 72.3,
+          "y": 90.0
+        },
+        {
+          "cls": "white",
+          "x": 184.0,
+          "y": 102.0
+        },
+        {
+          "cls": "white",
+          "x": 143.7,
+          "y": 82.7
+        },
+        {
+          "cls": "white",
+          "x": 110.3,
+          "y": 83.7
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142727_525_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 263.6,
+          "y": 138.6
+        },
+        {
+          "cls": "white",
+          "x": 263.0,
+          "y": 90.0
+        },
+        {
+          "cls": "white",
+          "x": 228.4,
+          "y": 92.1
+        },
+        {
+          "cls": "white",
+          "x": 296.8,
+          "y": 94.0
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142728_868_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 186.0,
+          "y": 133.5
+        },
+        {
+          "cls": "orange",
+          "x": 56.0,
+          "y": 120.0
+        },
+        {
+          "cls": "white",
+          "x": 186.4,
+          "y": 83.1
+        },
+        {
+          "cls": "white",
+          "x": 260.9,
+          "y": 107.5
+        },
+        {
+          "cls": "white",
+          "x": 222.6,
+          "y": 84.7
+        },
+        {
+          "cls": "white",
+          "x": 149.9,
+          "y": 87.6
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142730_208_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 162.9,
+          "y": 134.6
+        },
+        {
+          "cls": "white",
+          "x": 163.5,
+          "y": 84.0
+        },
+        {
+          "cls": "white",
+          "x": 126.6,
+          "y": 88.9
+        },
+        {
+          "cls": "white",
+          "x": 239.0,
+          "y": 106.5
+        },
+        {
+          "cls": "white",
+          "x": 199.8,
+          "y": 84.2
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142731_550_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 163.3,
+          "y": 134.5
+        },
+        {
+          "cls": "white",
+          "x": 200.0,
+          "y": 84.0
+        },
+        {
+          "cls": "white",
+          "x": 126.6,
+          "y": 88.9
+        },
+        {
+          "cls": "white",
+          "x": 163.6,
+          "y": 83.9
+        },
+        {
+          "cls": "white",
+          "x": 239.0,
+          "y": 106.5
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142732_908_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 138.0,
+          "y": 135.5
+        },
+        {
+          "cls": "white",
+          "x": 139.5,
+          "y": 83.0
+        },
+        {
+          "cls": "white",
+          "x": 176.6,
+          "y": 82.7
+        },
+        {
+          "cls": "white",
+          "x": 216.1,
+          "y": 104.9
+        },
+        {
+          "cls": "white",
+          "x": 103.0,
+          "y": 89.1
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142734_251_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 17.5,
+          "y": 170.4
+        },
+        {
+          "cls": "white",
+          "x": 32.7,
+          "y": 95.9
+        },
+        {
+          "cls": "white",
+          "x": 71.2,
+          "y": 92.0
+        },
+        {
+          "cls": "white",
+          "x": 112.1,
+          "y": 117.9
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142735_600_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 43.5,
+          "y": 179.5
+        },
+        {
+          "cls": "white",
+          "x": 100.5,
+          "y": 97.0
+        },
+        {
+          "cls": "white",
+          "x": 59.9,
+          "y": 100.3
+        },
+        {
+          "cls": "white",
+          "x": 19.4,
+          "y": 111.4
+        },
+        {
+          "cls": "white",
+          "x": 144.3,
+          "y": 124.7
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142736_927_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 257.7,
+          "y": 176.6
+        },
+        {
+          "cls": "white",
+          "x": 223.6,
+          "y": 101.7
+        },
+        {
+          "cls": "white",
+          "x": 305.6,
+          "y": 102.9
+        },
+        {
+          "cls": "white",
+          "x": 266.3,
+          "y": 99.0
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142738_269_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 246.4,
+          "y": 177.9
+        },
+        {
+          "cls": "white",
+          "x": 257.4,
+          "y": 98.9
+        },
+        {
+          "cls": "white",
+          "x": 297.4,
+          "y": 102.9
+        },
+        {
+          "cls": "white",
+          "x": 214.0,
+          "y": 102.2
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142739_633_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 150.0,
+          "y": 176.5
+        },
+        {
+          "cls": "white",
+          "x": 116.4,
+          "y": 101.1
+        },
+        {
+          "cls": "white",
+          "x": 161.4,
+          "y": 94.1
+        },
+        {
+          "cls": "white",
+          "x": 204.4,
+          "y": 94.1
+        },
+        {
+          "cls": "white",
+          "x": 251.9,
+          "y": 126.5
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142740_983_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 20.9,
+          "y": 181.7
+        },
+        {
+          "cls": "white",
+          "x": 117.3,
+          "y": 122.5
+        },
+        {
+          "cls": "white",
+          "x": 32.0,
+          "y": 98.7
+        },
+        {
+          "cls": "white",
+          "x": 71.9,
+          "y": 94.6
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142742_308_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 166.5,
+          "y": 169.9
+        },
+        {
+          "cls": "white",
+          "x": 260.8,
+          "y": 126.6
+        },
+        {
+          "cls": "white",
+          "x": 130.6,
+          "y": 102.1
+        },
+        {
+          "cls": "white",
+          "x": 216.0,
+          "y": 97.1
+        },
+        {
+          "cls": "white",
+          "x": 174.7,
+          "y": 96.7
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142743_671_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 159.1,
+          "y": 130.0
+        },
+        {
+          "cls": "white",
+          "x": 167.5,
+          "y": 82.8
+        },
+        {
+          "cls": "white",
+          "x": 130.8,
+          "y": 87.2
+        },
+        {
+          "cls": "white",
+          "x": 238.1,
+          "y": 104.9
+        },
+        {
+          "cls": "white",
+          "x": 203.1,
+          "y": 83.6
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142744_999_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 153.9,
+          "y": 127.3
+        },
+        {
+          "cls": "white",
+          "x": 125.5,
+          "y": 87.0
+        },
+        {
+          "cls": "white",
+          "x": 161.3,
+          "y": 82.9
+        },
+        {
+          "cls": "white",
+          "x": 230.1,
+          "y": 103.6
+        },
+        {
+          "cls": "white",
+          "x": 196.5,
+          "y": 83.4
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142746_350_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 153.7,
+          "y": 127.3
+        },
+        {
+          "cls": "white",
+          "x": 161.0,
+          "y": 83.0
+        },
+        {
+          "cls": "white",
+          "x": 125.1,
+          "y": 86.9
+        },
+        {
+          "cls": "white",
+          "x": 230.0,
+          "y": 103.5
+        },
+        {
+          "cls": "white",
+          "x": 196.4,
+          "y": 83.1
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142747_681_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "white",
+          "x": 221.6,
+          "y": 92.8
+        },
+        {
+          "cls": "white",
+          "x": 161.5,
+          "y": 82.9
+        },
+        {
+          "cls": "white",
+          "x": 196.4,
+          "y": 83.1
+        },
+        {
+          "cls": "white",
+          "x": 125.5,
+          "y": 87.3
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142749_032_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 161.6,
+          "y": 96.4
+        },
+        {
+          "cls": "white",
+          "x": 148.0,
+          "y": 103.3
+        },
+        {
+          "cls": "white",
+          "x": 125.5,
+          "y": 87.0
+        },
+        {
+          "cls": "white",
+          "x": 196.4,
+          "y": 83.1
+        },
+        {
+          "cls": "white",
+          "x": 161.3,
+          "y": 83.3
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142750_381_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 162.1,
+          "y": 96.5
+        },
+        {
+          "cls": "white",
+          "x": 182.5,
+          "y": 101.2
+        },
+        {
+          "cls": "white",
+          "x": 140.2,
+          "y": 102.5
+        },
+        {
+          "cls": "white",
+          "x": 125.4,
+          "y": 87.0
+        },
+        {
+          "cls": "white",
+          "x": 161.0,
+          "y": 83.0
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142751_732_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 162.1,
+          "y": 96.6
+        },
+        {
+          "cls": "white",
+          "x": 142.5,
+          "y": 93.0
+        },
+        {
+          "cls": "white",
+          "x": 188.9,
+          "y": 99.7
+        },
+        {
+          "cls": "white",
+          "x": 129.7,
+          "y": 103.1
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142753_080_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 162.3,
+          "y": 96.9
+        },
+        {
+          "cls": "white",
+          "x": 108.4,
+          "y": 101.1
+        },
+        {
+          "cls": "white",
+          "x": 124.4,
+          "y": 99.3
+        },
+        {
+          "cls": "white",
+          "x": 204.2,
+          "y": 99.5
+        },
+        {
+          "cls": "white",
+          "x": 146.6,
+          "y": 90.9
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142754_414_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 161.4,
+          "y": 96.9
+        },
+        {
+          "cls": "white",
+          "x": 199.2,
+          "y": 99.9
+        },
+        {
+          "cls": "white",
+          "x": 87.0,
+          "y": 100.7
+        },
+        {
+          "cls": "white",
+          "x": 104.9,
+          "y": 104.6
+        },
+        {
+          "cls": "white",
+          "x": 147.0,
+          "y": 92.4
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142755_749_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 162.0,
+          "y": 96.2
+        },
+        {
+          "cls": "white",
+          "x": 75.3,
+          "y": 101.9
+        },
+        {
+          "cls": "white",
+          "x": 92.9,
+          "y": 107.9
+        },
+        {
+          "cls": "white",
+          "x": 141.2,
+          "y": 91.7
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142757_088_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 158.6,
+          "y": 103.9
+        },
+        {
+          "cls": "white",
+          "x": 75.3,
+          "y": 101.9
+        },
+        {
+          "cls": "white",
+          "x": 102.1,
+          "y": 107.0
+        },
+        {
+          "cls": "white",
+          "x": 119.5,
+          "y": 91.2
+        },
+        {
+          "cls": "white",
+          "x": 140.1,
+          "y": 91.5
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142758_421_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 142.7,
+          "y": 110.1
+        },
+        {
+          "cls": "white",
+          "x": 97.9,
+          "y": 107.3
+        },
+        {
+          "cls": "white",
+          "x": 75.3,
+          "y": 101.7
+        },
+        {
+          "cls": "white",
+          "x": 154.3,
+          "y": 100.0
+        },
+        {
+          "cls": "white",
+          "x": 140.1,
+          "y": 91.3
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142759_782_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 117.7,
+          "y": 113.4
+        },
+        {
+          "cls": "white",
+          "x": 75.3,
+          "y": 101.9
+        },
+        {
+          "cls": "white",
+          "x": 97.7,
+          "y": 107.1
+        },
+        {
+          "cls": "white",
+          "x": 206.5,
+          "y": 108.7
+        },
+        {
+          "cls": "white",
+          "x": 140.5,
+          "y": 91.8
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142801_129_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 92.1,
+          "y": 113.1
+        },
+        {
+          "cls": "white",
+          "x": 75.3,
+          "y": 101.9
+        },
+        {
+          "cls": "white",
+          "x": 129.3,
+          "y": 105.3
+        },
+        {
+          "cls": "white",
+          "x": 140.4,
+          "y": 91.6
+        },
+        {
+          "cls": "white",
+          "x": 97.3,
+          "y": 108.0
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142802_464_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 73.4,
+          "y": 112.0
+        },
+        {
+          "cls": "orange",
+          "x": 31.9,
+          "y": 120.0
+        },
+        {
+          "cls": "white",
+          "x": 97.1,
+          "y": 107.3
+        },
+        {
+          "cls": "white",
+          "x": 75.1,
+          "y": 101.6
+        },
+        {
+          "cls": "white",
+          "x": 69.3,
+          "y": 99.7
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142803_812_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "white",
+          "x": 62.0,
+          "y": 96.0
+        },
+        {
+          "cls": "white",
+          "x": 96.7,
+          "y": 106.9
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142805_140_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 123.5,
+          "y": 101.5
+        },
+        {
+          "cls": "white",
+          "x": 96.6,
+          "y": 107.4
+        },
+        {
+          "cls": "white",
+          "x": 144.7,
+          "y": 96.0
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142806_473_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 109.5,
+          "y": 101.5
+        },
+        {
+          "cls": "white",
+          "x": 96.6,
+          "y": 107.4
+        },
+        {
+          "cls": "white",
+          "x": 156.5,
+          "y": 103.4
+        },
+        {
+          "cls": "white",
+          "x": 143.5,
+          "y": 94.0
+        },
+        {
+          "cls": "white",
+          "x": 163.6,
+          "y": 92.3
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142807_829_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 91.5,
+          "y": 101.6
+        },
+        {
+          "cls": "white",
+          "x": 138.0,
+          "y": 94.3
+        },
+        {
+          "cls": "white",
+          "x": 96.3,
+          "y": 107.7
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142809_165_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "white",
+          "x": 96.6,
+          "y": 106.9
+        },
+        {
+          "cls": "white",
+          "x": 136.4,
+          "y": 93.9
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142810_514_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "white",
+          "x": 156.6,
+          "y": 103.3
+        },
+        {
+          "cls": "white",
+          "x": 135.8,
+          "y": 94.0
+        },
+        {
+          "cls": "white",
+          "x": 96.9,
+          "y": 107.4
+        },
+        {
+          "cls": "white",
+          "x": 163.7,
+          "y": 92.7
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142811_852_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 147.5,
+          "y": 92.7
+        },
+        {
+          "cls": "white",
+          "x": 96.8,
+          "y": 107.0
+        },
+        {
+          "cls": "white",
+          "x": 156.3,
+          "y": 103.1
+        },
+        {
+          "cls": "white",
+          "x": 135.9,
+          "y": 93.9
+        },
+        {
+          "cls": "white",
+          "x": 163.7,
+          "y": 91.9
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142813_212_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 141.5,
+          "y": 93.1
+        },
+        {
+          "cls": "white",
+          "x": 96.5,
+          "y": 107.0
+        },
+        {
+          "cls": "white",
+          "x": 156.8,
+          "y": 103.4
+        },
+        {
+          "cls": "white",
+          "x": 175.2,
+          "y": 92.8
+        },
+        {
+          "cls": "white",
+          "x": 136.0,
+          "y": 95.3
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142814_537_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "white",
+          "x": 156.8,
+          "y": 103.4
+        },
+        {
+          "cls": "white",
+          "x": 97.0,
+          "y": 107.3
+        },
+        {
+          "cls": "white",
+          "x": 175.7,
+          "y": 92.8
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142815_861_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 137.6,
+          "y": 93.3
+        },
+        {
+          "cls": "white",
+          "x": 96.6,
+          "y": 107.3
+        },
+        {
+          "cls": "white",
+          "x": 190.4,
+          "y": 101.6
+        },
+        {
+          "cls": "white",
+          "x": 156.8,
+          "y": 103.4
+        },
+        {
+          "cls": "white",
+          "x": 175.5,
+          "y": 93.0
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142817_214_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 137.5,
+          "y": 93.6
+        },
+        {
+          "cls": "white",
+          "x": 97.1,
+          "y": 107.4
+        },
+        {
+          "cls": "white",
+          "x": 157.1,
+          "y": 103.4
+        },
+        {
+          "cls": "white",
+          "x": 175.7,
+          "y": 92.8
+        },
+        {
+          "cls": "white",
+          "x": 190.9,
+          "y": 101.6
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142818_561_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 137.6,
+          "y": 93.8
+        },
+        {
+          "cls": "white",
+          "x": 97.1,
+          "y": 107.4
+        },
+        {
+          "cls": "white",
+          "x": 157.1,
+          "y": 103.4
+        },
+        {
+          "cls": "white",
+          "x": 175.6,
+          "y": 92.9
+        },
+        {
+          "cls": "white",
+          "x": 190.9,
+          "y": 101.6
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142819_893_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 137.5,
+          "y": 93.6
+        },
+        {
+          "cls": "white",
+          "x": 97.1,
+          "y": 107.4
+        },
+        {
+          "cls": "white",
+          "x": 157.1,
+          "y": 103.4
+        },
+        {
+          "cls": "white",
+          "x": 175.7,
+          "y": 92.8
+        },
+        {
+          "cls": "white",
+          "x": 190.9,
+          "y": 101.6
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142821_230_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 174.1,
+          "y": 101.1
+        },
+        {
+          "cls": "white",
+          "x": 125.2,
+          "y": 118.0
+        },
+        {
+          "cls": "white",
+          "x": 236.0,
+          "y": 114.0
+        },
+        {
+          "cls": "white",
+          "x": 197.5,
+          "y": 115.4
+        },
+        {
+          "cls": "white",
+          "x": 217.7,
+          "y": 101.5
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142822_578_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 200.4,
+          "y": 105.3
+        },
+        {
+          "cls": "white",
+          "x": 150.0,
+          "y": 123.1
+        },
+        {
+          "cls": "white",
+          "x": 226.0,
+          "y": 123.3
+        },
+        {
+          "cls": "white",
+          "x": 245.0,
+          "y": 108.7
+        },
+        {
+          "cls": "white",
+          "x": 263.3,
+          "y": 122.7
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142823_910_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 176.0,
+          "y": 103.3
+        },
+        {
+          "cls": "white",
+          "x": 127.1,
+          "y": 122.2
+        },
+        {
+          "cls": "white",
+          "x": 220.5,
+          "y": 104.4
+        },
+        {
+          "cls": "white",
+          "x": 240.2,
+          "y": 116.0
+        },
+        {
+          "cls": "white",
+          "x": 200.0,
+          "y": 120.0
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142825_260_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 181.8,
+          "y": 95.4
+        },
+        {
+          "cls": "white",
+          "x": 141.0,
+          "y": 107.5
+        },
+        {
+          "cls": "white",
+          "x": 236.0,
+          "y": 105.5
+        },
+        {
+          "cls": "white",
+          "x": 202.9,
+          "y": 106.3
+        },
+        {
+          "cls": "white",
+          "x": 220.4,
+          "y": 96.1
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142826_593_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 165.1,
+          "y": 93.3
+        },
+        {
+          "cls": "white",
+          "x": 124.0,
+          "y": 105.5
+        },
+        {
+          "cls": "white",
+          "x": 184.8,
+          "y": 103.5
+        },
+        {
+          "cls": "white",
+          "x": 218.2,
+          "y": 102.5
+        },
+        {
+          "cls": "white",
+          "x": 203.1,
+          "y": 93.6
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142827_943_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 109.2,
+          "y": 93.1
+        },
+        {
+          "cls": "white",
+          "x": 63.5,
+          "y": 107.8
+        },
+        {
+          "cls": "white",
+          "x": 161.0,
+          "y": 101.5
+        },
+        {
+          "cls": "white",
+          "x": 125.1,
+          "y": 103.8
+        },
+        {
+          "cls": "white",
+          "x": 147.6,
+          "y": 92.4
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142829_282_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 149.5,
+          "y": 98.1
+        },
+        {
+          "cls": "white",
+          "x": 104.5,
+          "y": 114.0
+        },
+        {
+          "cls": "white",
+          "x": 171.6,
+          "y": 110.2
+        },
+        {
+          "cls": "white",
+          "x": 208.1,
+          "y": 108.6
+        },
+        {
+          "cls": "white",
+          "x": 190.2,
+          "y": 98.2
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142830_635_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 155.2,
+          "y": 100.3
+        },
+        {
+          "cls": "white",
+          "x": 110.7,
+          "y": 117.8
+        },
+        {
+          "cls": "white",
+          "x": 180.4,
+          "y": 113.7
+        },
+        {
+          "cls": "white",
+          "x": 197.5,
+          "y": 100.3
+        },
+        {
+          "cls": "white",
+          "x": 217.4,
+          "y": 111.6
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142831_971_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 145.3,
+          "y": 106.5
+        },
+        {
+          "cls": "white",
+          "x": 97.2,
+          "y": 127.6
+        },
+        {
+          "cls": "white",
+          "x": 172.9,
+          "y": 121.7
+        },
+        {
+          "cls": "white",
+          "x": 213.0,
+          "y": 118.4
+        },
+        {
+          "cls": "white",
+          "x": 191.9,
+          "y": 105.7
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142833_316_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 167.3,
+          "y": 97.2
+        },
+        {
+          "cls": "white",
+          "x": 126.2,
+          "y": 112.0
+        },
+        {
+          "cls": "white",
+          "x": 208.0,
+          "y": 97.0
+        },
+        {
+          "cls": "white",
+          "x": 191.6,
+          "y": 108.8
+        },
+        {
+          "cls": "white",
+          "x": 225.9,
+          "y": 107.1
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142834_675_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 144.8,
+          "y": 103.5
+        },
+        {
+          "cls": "white",
+          "x": 97.8,
+          "y": 123.3
+        },
+        {
+          "cls": "white",
+          "x": 171.1,
+          "y": 117.5
+        },
+        {
+          "cls": "white",
+          "x": 209.9,
+          "y": 114.4
+        },
+        {
+          "cls": "white",
+          "x": 189.0,
+          "y": 102.5
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142836_059_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 169.2,
+          "y": 100.4
+        },
+        {
+          "cls": "white",
+          "x": 129.0,
+          "y": 115.0
+        },
+        {
+          "cls": "white",
+          "x": 193.1,
+          "y": 112.1
+        },
+        {
+          "cls": "white",
+          "x": 227.1,
+          "y": 110.1
+        },
+        {
+          "cls": "white",
+          "x": 209.5,
+          "y": 100.5
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142837_398_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 173.5,
+          "y": 96.5
+        },
+        {
+          "cls": "white",
+          "x": 133.9,
+          "y": 110.4
+        },
+        {
+          "cls": "white",
+          "x": 196.8,
+          "y": 107.5
+        },
+        {
+          "cls": "white",
+          "x": 230.1,
+          "y": 106.4
+        },
+        {
+          "cls": "white",
+          "x": 213.2,
+          "y": 97.0
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142838_757_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 173.2,
+          "y": 96.2
+        },
+        {
+          "cls": "white",
+          "x": 133.4,
+          "y": 110.0
+        },
+        {
+          "cls": "white",
+          "x": 196.4,
+          "y": 107.4
+        },
+        {
+          "cls": "white",
+          "x": 230.0,
+          "y": 106.0
+        },
+        {
+          "cls": "white",
+          "x": 212.7,
+          "y": 96.5
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142840_114_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 175.1,
+          "y": 94.8
+        },
+        {
+          "cls": "white",
+          "x": 135.0,
+          "y": 108.5
+        },
+        {
+          "cls": "white",
+          "x": 198.1,
+          "y": 105.9
+        },
+        {
+          "cls": "white",
+          "x": 231.5,
+          "y": 104.8
+        },
+        {
+          "cls": "white",
+          "x": 214.4,
+          "y": 95.1
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142841_458_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 173.2,
+          "y": 93.0
+        },
+        {
+          "cls": "white",
+          "x": 135.0,
+          "y": 105.2
+        },
+        {
+          "cls": "white",
+          "x": 226.3,
+          "y": 102.3
+        },
+        {
+          "cls": "white",
+          "x": 194.3,
+          "y": 103.1
+        },
+        {
+          "cls": "white",
+          "x": 210.1,
+          "y": 93.4
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142842_795_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 157.2,
+          "y": 99.4
+        },
+        {
+          "cls": "white",
+          "x": 112.5,
+          "y": 116.7
+        },
+        {
+          "cls": "white",
+          "x": 181.8,
+          "y": 111.9
+        },
+        {
+          "cls": "white",
+          "x": 199.5,
+          "y": 98.8
+        },
+        {
+          "cls": "white",
+          "x": 218.8,
+          "y": 109.8
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142844_139_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 157.3,
+          "y": 103.6
+        },
+        {
+          "cls": "white",
+          "x": 110.3,
+          "y": 123.2
+        },
+        {
+          "cls": "white",
+          "x": 223.0,
+          "y": 115.6
+        },
+        {
+          "cls": "white",
+          "x": 202.7,
+          "y": 103.4
+        },
+        {
+          "cls": "white",
+          "x": 184.0,
+          "y": 118.2
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142845_481_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 167.3,
+          "y": 97.2
+        },
+        {
+          "cls": "white",
+          "x": 126.0,
+          "y": 111.9
+        },
+        {
+          "cls": "white",
+          "x": 190.4,
+          "y": 108.4
+        },
+        {
+          "cls": "white",
+          "x": 225.0,
+          "y": 106.8
+        },
+        {
+          "cls": "white",
+          "x": 207.2,
+          "y": 97.0
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142846_824_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 167.5,
+          "y": 94.2
+        },
+        {
+          "cls": "white",
+          "x": 125.3,
+          "y": 108.9
+        },
+        {
+          "cls": "white",
+          "x": 190.0,
+          "y": 105.6
+        },
+        {
+          "cls": "white",
+          "x": 206.6,
+          "y": 93.9
+        },
+        {
+          "cls": "white",
+          "x": 224.6,
+          "y": 104.0
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142848_174_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 168.6,
+          "y": 95.3
+        },
+        {
+          "cls": "white",
+          "x": 127.2,
+          "y": 109.8
+        },
+        {
+          "cls": "white",
+          "x": 191.6,
+          "y": 106.6
+        },
+        {
+          "cls": "white",
+          "x": 208.4,
+          "y": 95.0
+        },
+        {
+          "cls": "white",
+          "x": 226.1,
+          "y": 105.1
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142849_523_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 165.9,
+          "y": 96.7
+        },
+        {
+          "cls": "white",
+          "x": 125.1,
+          "y": 111.4
+        },
+        {
+          "cls": "white",
+          "x": 223.9,
+          "y": 106.6
+        },
+        {
+          "cls": "white",
+          "x": 189.6,
+          "y": 108.1
+        },
+        {
+          "cls": "white",
+          "x": 206.5,
+          "y": 96.6
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142850_884_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 177.2,
+          "y": 97.8
+        },
+        {
+          "cls": "white",
+          "x": 138.1,
+          "y": 111.1
+        },
+        {
+          "cls": "white",
+          "x": 200.1,
+          "y": 109.0
+        },
+        {
+          "cls": "white",
+          "x": 233.4,
+          "y": 108.0
+        },
+        {
+          "cls": "white",
+          "x": 216.6,
+          "y": 98.4
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142852_239_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 158.4,
+          "y": 101.4
+        },
+        {
+          "cls": "white",
+          "x": 111.3,
+          "y": 120.6
+        },
+        {
+          "cls": "white",
+          "x": 183.7,
+          "y": 115.7
+        },
+        {
+          "cls": "white",
+          "x": 222.4,
+          "y": 113.4
+        },
+        {
+          "cls": "white",
+          "x": 202.1,
+          "y": 101.4
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142853_590_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 183.7,
+          "y": 99.8
+        },
+        {
+          "cls": "white",
+          "x": 139.6,
+          "y": 116.1
+        },
+        {
+          "cls": "white",
+          "x": 208.5,
+          "y": 113.0
+        },
+        {
+          "cls": "white",
+          "x": 245.0,
+          "y": 111.8
+        },
+        {
+          "cls": "white",
+          "x": 226.0,
+          "y": 100.5
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142854_951_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 179.4,
+          "y": 94.7
+        },
+        {
+          "cls": "white",
+          "x": 137.0,
+          "y": 108.0
+        },
+        {
+          "cls": "white",
+          "x": 234.8,
+          "y": 105.5
+        },
+        {
+          "cls": "white",
+          "x": 200.6,
+          "y": 106.1
+        },
+        {
+          "cls": "white",
+          "x": 217.7,
+          "y": 95.6
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142856_321_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 173.7,
+          "y": 101.7
+        },
+        {
+          "cls": "white",
+          "x": 127.6,
+          "y": 119.4
+        },
+        {
+          "cls": "white",
+          "x": 199.1,
+          "y": 115.9
+        },
+        {
+          "cls": "white",
+          "x": 236.6,
+          "y": 114.1
+        },
+        {
+          "cls": "white",
+          "x": 217.4,
+          "y": 102.4
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142857_662_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 174.2,
+          "y": 101.5
+        },
+        {
+          "cls": "white",
+          "x": 127.8,
+          "y": 118.9
+        },
+        {
+          "cls": "white",
+          "x": 237.0,
+          "y": 114.0
+        },
+        {
+          "cls": "white",
+          "x": 199.2,
+          "y": 115.8
+        },
+        {
+          "cls": "white",
+          "x": 217.5,
+          "y": 102.0
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142859_012_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 174.4,
+          "y": 102.6
+        },
+        {
+          "cls": "white",
+          "x": 127.9,
+          "y": 120.7
+        },
+        {
+          "cls": "white",
+          "x": 199.5,
+          "y": 116.8
+        },
+        {
+          "cls": "white",
+          "x": 217.5,
+          "y": 103.0
+        },
+        {
+          "cls": "white",
+          "x": 237.0,
+          "y": 115.0
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142900_354_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 174.1,
+          "y": 102.2
+        },
+        {
+          "cls": "white",
+          "x": 127.6,
+          "y": 119.9
+        },
+        {
+          "cls": "white",
+          "x": 236.9,
+          "y": 114.3
+        },
+        {
+          "cls": "white",
+          "x": 199.1,
+          "y": 116.3
+        },
+        {
+          "cls": "white",
+          "x": 217.7,
+          "y": 102.3
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142901_709_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 175.3,
+          "y": 102.5
+        },
+        {
+          "cls": "white",
+          "x": 129.4,
+          "y": 119.9
+        },
+        {
+          "cls": "white",
+          "x": 238.0,
+          "y": 115.0
+        },
+        {
+          "cls": "white",
+          "x": 218.6,
+          "y": 102.9
+        },
+        {
+          "cls": "white",
+          "x": 200.5,
+          "y": 116.7
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142903_046_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 175.4,
+          "y": 102.6
+        },
+        {
+          "cls": "white",
+          "x": 129.2,
+          "y": 119.9
+        },
+        {
+          "cls": "white",
+          "x": 200.6,
+          "y": 116.3
+        },
+        {
+          "cls": "white",
+          "x": 218.6,
+          "y": 102.8
+        },
+        {
+          "cls": "white",
+          "x": 237.9,
+          "y": 114.7
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142904_405_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 175.3,
+          "y": 102.5
+        },
+        {
+          "cls": "white",
+          "x": 129.0,
+          "y": 120.0
+        },
+        {
+          "cls": "white",
+          "x": 218.6,
+          "y": 102.9
+        },
+        {
+          "cls": "white",
+          "x": 238.0,
+          "y": 114.5
+        },
+        {
+          "cls": "white",
+          "x": 200.5,
+          "y": 116.3
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142905_771_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 244.2,
+          "y": 114.5
+        },
+        {
+          "cls": "white",
+          "x": 194.1,
+          "y": 134.4
+        },
+        {
+          "cls": "white",
+          "x": 311.0,
+          "y": 133.5
+        },
+        {
+          "cls": "white",
+          "x": 272.9,
+          "y": 134.3
+        },
+        {
+          "cls": "white",
+          "x": 289.7,
+          "y": 117.6
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142907_121_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 140.0,
+          "y": 115.3
+        },
+        {
+          "cls": "white",
+          "x": 84.0,
+          "y": 145.3
+        },
+        {
+          "cls": "white",
+          "x": 172.5,
+          "y": 135.5
+        },
+        {
+          "cls": "white",
+          "x": 218.1,
+          "y": 129.8
+        },
+        {
+          "cls": "white",
+          "x": 192.1,
+          "y": 114.0
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142908_474_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 204.3,
+          "y": 117.2
+        },
+        {
+          "cls": "white",
+          "x": 236.3,
+          "y": 139.2
+        },
+        {
+          "cls": "white",
+          "x": 279.5,
+          "y": 136.0
+        },
+        {
+          "cls": "white",
+          "x": 254.8,
+          "y": 118.9
+        },
+        {
+          "cls": "white",
+          "x": 152.0,
+          "y": 144.2
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142909_804_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 150.2,
+          "y": 115.7
+        },
+        {
+          "cls": "orange",
+          "x": 8.0,
+          "y": 168.0
+        },
+        {
+          "cls": "white",
+          "x": 94.1,
+          "y": 144.6
+        },
+        {
+          "cls": "white",
+          "x": 182.5,
+          "y": 136.1
+        },
+        {
+          "cls": "white",
+          "x": 227.9,
+          "y": 131.1
+        },
+        {
+          "cls": "white",
+          "x": 201.9,
+          "y": 114.6
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142911_154_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 78.5,
+          "y": 114.0
+        },
+        {
+          "cls": "white",
+          "x": 29.1,
+          "y": 144.9
+        },
+        {
+          "cls": "white",
+          "x": 108.9,
+          "y": 131.3
+        },
+        {
+          "cls": "white",
+          "x": 153.0,
+          "y": 123.5
+        },
+        {
+          "cls": "white",
+          "x": 127.7,
+          "y": 109.9
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142912_503_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 178.3,
+          "y": 106.1
+        },
+        {
+          "cls": "white",
+          "x": 130.7,
+          "y": 126.3
+        },
+        {
+          "cls": "white",
+          "x": 206.1,
+          "y": 121.9
+        },
+        {
+          "cls": "white",
+          "x": 245.0,
+          "y": 119.6
+        },
+        {
+          "cls": "white",
+          "x": 223.1,
+          "y": 106.6
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142913_870_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 171.2,
+          "y": 98.0
+        },
+        {
+          "cls": "white",
+          "x": 129.5,
+          "y": 113.8
+        },
+        {
+          "cls": "white",
+          "x": 195.7,
+          "y": 110.0
+        },
+        {
+          "cls": "white",
+          "x": 230.8,
+          "y": 108.5
+        },
+        {
+          "cls": "white",
+          "x": 211.9,
+          "y": 98.0
+        }
+      ],
+      "verified": true
+    },
+    "ball_20261217_142915_203_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 183.5,
+          "y": 102.2
+        },
+        {
+          "cls": "white",
+          "x": 135.5,
+          "y": 118.0
+        },
+        {
+          "cls": "white",
+          "x": 242.7,
+          "y": 114.0
+        },
+        {
+          "cls": "white",
+          "x": 205.2,
+          "y": 115.1
+        },
+        {
+          "cls": "white",
+          "x": 225.2,
+          "y": 102.5
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142916_542_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 153.6,
+          "y": 102.5
+        },
+        {
+          "cls": "white",
+          "x": 101.3,
+          "y": 121.0
+        },
+        {
+          "cls": "white",
+          "x": 174.9,
+          "y": 117.0
+        },
+        {
+          "cls": "white",
+          "x": 215.6,
+          "y": 115.1
+        },
+        {
+          "cls": "white",
+          "x": 198.4,
+          "y": 102.8
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142917_886_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 165.2,
+          "y": 102.0
+        },
+        {
+          "cls": "white",
+          "x": 117.6,
+          "y": 120.4
+        },
+        {
+          "cls": "white",
+          "x": 209.8,
+          "y": 102.3
+        },
+        {
+          "cls": "white",
+          "x": 190.5,
+          "y": 116.4
+        },
+        {
+          "cls": "white",
+          "x": 229.2,
+          "y": 114.4
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142919_228_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 186.7,
+          "y": 111.9
+        },
+        {
+          "cls": "white",
+          "x": 141.5,
+          "y": 130.0
+        },
+        {
+          "cls": "white",
+          "x": 214.3,
+          "y": 127.0
+        },
+        {
+          "cls": "white",
+          "x": 251.5,
+          "y": 125.0
+        },
+        {
+          "cls": "white",
+          "x": 230.6,
+          "y": 112.6
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142920_569_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 150.2,
+          "y": 104.4
+        },
+        {
+          "cls": "white",
+          "x": 104.4,
+          "y": 125.7
+        },
+        {
+          "cls": "white",
+          "x": 178.5,
+          "y": 119.3
+        },
+        {
+          "cls": "white",
+          "x": 217.3,
+          "y": 116.1
+        },
+        {
+          "cls": "white",
+          "x": 195.1,
+          "y": 104.1
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142921_913_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 211.1,
+          "y": 107.7
+        },
+        {
+          "cls": "white",
+          "x": 165.5,
+          "y": 125.4
+        },
+        {
+          "cls": "white",
+          "x": 275.9,
+          "y": 122.1
+        },
+        {
+          "cls": "white",
+          "x": 239.0,
+          "y": 123.4
+        },
+        {
+          "cls": "white",
+          "x": 254.7,
+          "y": 108.8
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "ball_20261217_142923_252_venue500_e24ms.jpg": {
+      "balls": [
+        {
+          "cls": "orange",
+          "x": 210.5,
+          "y": 107.3
+        },
+        {
+          "cls": "white",
+          "x": 165.1,
+          "y": 125.4
+        },
+        {
+          "cls": "white",
+          "x": 275.7,
+          "y": 122.1
+        },
+        {
+          "cls": "white",
+          "x": 238.6,
+          "y": 123.2
+        },
+        {
+          "cls": "white",
+          "x": 254.6,
+          "y": 108.6
+        }
+      ],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_001_r1.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_002_r1.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_012_r2.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_013_r2.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_014_r2.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_015_r2.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_016_r2.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_017_r2.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_018_r2.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_019_r2.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_020_r2.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_021_r2.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_022_r2.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_023_r3.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_024_r3.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_025_r3.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_026_r3.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_027_r3.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_028_r3.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_029_r3.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_030_r3.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_031_r3.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_032_r3.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_033_r3.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_034_r4.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_035_r4.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_036_r4.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_037_r4.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_039_r4.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_042_r4.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_045_r5.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_046_r5.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_047_r5.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_048_r5.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_049_r5.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_050_r5.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_051_r5.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_052_r5.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_053_r5.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_054_r5.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    },
+    "venue_empty_omv_055_r5.jpg": {
+      "balls": [],
+      "verified": true,
+      "skipped": false
+    }
+  }
+}
