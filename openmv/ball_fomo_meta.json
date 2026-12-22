@@ -1,0 +1,52 @@
+{
+  "input_h": 120,
+  "input_w": 160,
+  "stride": 8,
+  "grid_h": 15,
+  "grid_w": 20,
+  "classes": [
+    "background",
+    "white",
+    "orange"
+  ],
+  "tflite_bytes": 31600,
+  "sha256_16": "d46af0344f635aa7",
+  "train_images": 122,
+  "val_images": 31,
+  "val_metrics_f32": {
+    "white": {
+      "tp": 51,
+      "fp": 5,
+      "fn": 20,
+      "precision": 0.9107,
+      "recall": 0.7183,
+      "f1": 0.8031
+    },
+    "orange": {
+      "tp": 17,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.9444,
+      "f1": 0.9714
+    }
+  },
+  "val_metrics_int8": {
+    "white": {
+      "tp": 51,
+      "fp": 5,
+      "fn": 20,
+      "precision": 0.9107,
+      "recall": 0.7183,
+      "f1": 0.8031
+    },
+    "orange": {
+      "tp": 17,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.9444,
+      "f1": 0.9714
+    }
+  }
+}
