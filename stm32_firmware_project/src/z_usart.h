@@ -9,6 +9,11 @@
 #define TB_USART2_COM 2
 #define TB_USART3_COM 3
 
+/* 1 = Remap USART1 to PB6(TX, DJ3) / PB7(RX, DJ4) for Bluetooth module (16328A_5.0V).
+ * 0 = Default USART1 on PA9(TX) / PA10(RX) (on-board CH340 USB).
+ * Note: ISP flashing via BOOT button always uses ROM Bootloader on PA9/PA10 regardless of this flag. */
+#define USART1_REMAP_PB6_PB7 1
+
 #define TB_USART_FLAG_ERR  0X0F
 #define TB_USART_FLAG_RXNE 0X20
 #define TB_USART_FLAG_TXE  0X80

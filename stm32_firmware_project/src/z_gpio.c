@@ -1,5 +1,6 @@
 #include "z_gpio.h"
 #include "z_delay.h"
+#include "z_usart.h"
 
 void tb_gpio_init(void) {
 	 /**********************
@@ -99,7 +100,12 @@ void dj_io_init(void) {
 	GPIO_InitStructure.GPIO_Mode = GPIO_Mode_Out_PP;
 	GPIO_Init(GPIOA, &GPIO_InitStructure);
 
+#if USART1_REMAP_PB6_PB7
+	/* Leave PB6 (DJ3) and PB7 (DJ4) untouched for USART1 Bluetooth remap */
+	GPIO_InitStructure.GPIO_Pin =  GPIO_Pin_3|GPIO_Pin_8|GPIO_Pin_9|GPIO_Pin_4;
+#else
 	GPIO_InitStructure.GPIO_Pin =  GPIO_Pin_3|GPIO_Pin_8|GPIO_Pin_9|GPIO_Pin_6|GPIO_Pin_7|GPIO_Pin_4;
+#endif
 	GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
 	GPIO_InitStructure.GPIO_Mode = GPIO_Mode_Out_PP;
 	GPIO_Init(GPIOB, &GPIO_InitStructure);	
@@ -110,8 +116,10 @@ void dj_io_set(u8 index, u8 level) {
 		case 0:gpioB_pin_set(3, level);break;
 		case 1:gpioB_pin_set(8, level);break;
 		case 2:gpioB_pin_set(9, level);break;
+#if !USART1_REMAP_PB6_PB7
 		case 3:gpioB_pin_set(6, level);break;
 		case 4:gpioB_pin_set(7, level);break;
+#endif
 		case 5:gpioB_pin_set(4, level);break;
 		default:break;
 	}

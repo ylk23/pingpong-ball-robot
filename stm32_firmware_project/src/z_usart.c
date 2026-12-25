@@ -21,6 +21,21 @@ void tb_usart1_init(u32 rate) {
     NVIC_InitTypeDef NVIC_InitStructure;  
   
 	
+#if USART1_REMAP_PB6_PB7
+    RCC_APB2PeriphClockCmd(RCC_APB2Periph_GPIOB | RCC_APB2Periph_AFIO | RCC_APB2Periph_USART1, ENABLE);
+    USART_DeInit(USART1);
+    GPIO_PinRemapConfig(GPIO_Remap_USART1, ENABLE);
+    /* Configure USART1 Tx (PB6 / PWM servo DJ3) as alternate function push-pull */
+    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_6;
+    GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
+    GPIO_InitStructure.GPIO_Mode = GPIO_Mode_AF_PP;
+    GPIO_Init(GPIOB, &GPIO_InitStructure);
+
+    /* Configure USART1 Rx (PB7 / PWM servo DJ4) as input pull-up (idle HIGH when unplugged) */
+    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_7;
+    GPIO_InitStructure.GPIO_Mode = GPIO_Mode_IPU;
+    GPIO_Init(GPIOB, &GPIO_InitStructure);
+#else
     RCC_APB2PeriphClockCmd(RCC_APB2Periph_GPIOA | RCC_APB2Periph_USART1, ENABLE);  
     USART_DeInit(USART1);  
     /* Configure USART Tx as alternate function push-pull */  
@@ -33,6 +48,7 @@ void tb_usart1_init(u32 rate) {
     GPIO_InitStructure.GPIO_Pin = GPIO_Pin_10;  
 	GPIO_InitStructure.GPIO_Mode = GPIO_Mode_IN_FLOATING;  
     GPIO_Init(GPIOA, &GPIO_InitStructure);  
+#endif
   
     USART_InitStructure.USART_BaudRate = rate;  
     USART_InitStructure.USART_WordLength = USART_WordLength_8b;  

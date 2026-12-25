@@ -305,7 +305,11 @@ void setup_uart1(void) {
 	//串口发送测试字符
 	uart1_send_str((u8 *)"uart1 check ok!\r\n");
 #if ENCODER_ODOM_MODE
+#if USART1_REMAP_PB6_PB7
+	uart1_send_str((u8 *)"VISION-ENC-BT 2026-12-25 USART1=PB6/PB7(DJ3/DJ4) diam=80mm LF=PA0/PA1 RF=PA6/PA7 cmds=$FWD/$ENC?/$ENCZ/$ENCC/$STOP+{62B}\r\n");
+#else
 	uart1_send_str((u8 *)"VISION-ENC 2026-12-21 diam=80mm LF=PA0/PA1 RF=PA6/PA7 equal_fwd=1 cmds=$FWD/$ENC?/$ENCZ/$ENCC/$STOP+{62B}\r\n");
+#endif
 #else
 	uart1_send_str((u8 *)"VISION-JOINT 2026-12-06 fwd=150 turn=150 map LF007 RF009 LR006 RR008 cal=99/150/100/150");
 	sprintf((char *)cmd_return, "VISION-JOINT runtime: fwd=%d turn=%d cal=%d/%d/%d/%d",

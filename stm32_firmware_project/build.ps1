@@ -116,7 +116,7 @@ $startupObj = Join-Path $out 'startup_stm32f10x_hd.o'
 if ($LASTEXITCODE -ne 0) { Write-Output "BUILD FAILED (native exit $LASTEXITCODE)"; return }
 $objects += $startupObj
 
-$name = 'car_vision_encoder_20261221'
+$name = 'car_vision_encoder_bt_pb67_20261225'
 $elf  = Join-Path $out ($name + '.elf')
 $hex  = Join-Path $out ($name + '.hex')
 $bin  = Join-Path $out ($name + '.bin')

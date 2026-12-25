@@ -30,7 +30,8 @@ pingpong-ball-robot/
 │   ├── ball_fomo.tflite                       #   纯球馆 INT8 FOMO v5 模型（部署为 /flash/ball_fomo.tflite）
 │   └── ball_fomo_meta.json                    #   模型网格、类别与验证集指标元数据
 ├── firmware/                                  # STM32F103C8T6 最新实测固件（直接可烧录）
-│   └── car_vision_encoder_20261221.hex        #   双前轮编码器 + 62B 舵机直驱固件（72,847 B）
+│   ├── car_vision_encoder_bt_pb67_20261225.hex # 最新：双前轮编码器 + USART1重映射PB6/PB7接蓝牙（72,884 B）
+│   └── car_vision_encoder_20261221.hex        #   基线：双前轮编码器 + 默认PA9/PA10 USB串口（72,847 B）
 ├── stm32_firmware_project/                    # 完整可编译 STM32 固件工程（GCC + Keil）
 │   ├── build.ps1                              #   一键 arm-none-eabi-gcc 编译脚本（自动找工具链）
 │   ├── USER/                                  #   核心业务源码（z_main.c, z_encoder.c, car_forward_calibration.c 等）
@@ -62,7 +63,8 @@ pingpong-ball-robot/
 | OpenMV | `/flash/move_test.py` | 11,847 | `72cab52783b8e8ab` | 独立运动标定脚本 |
 | OpenMV | `/flash/ball_fomo.tflite` | 31,600 | `d46af0344f635aa7` | FOMO v5 纯球馆 INT8 模型 |
 | OpenMV | `/flash/field.on` | 0 | — | **空标志文件**：存在时上电自动进入捡球主循环 |
-| STM32 | `firmware/car_vision_encoder_20261221.hex` | 72,847 | `7f089203acf2bc80` | 逐字节刷写校验 25,868/25,868 B PASS |
+| STM32 (最新蓝牙版) | `firmware/car_vision_encoder_bt_pb67_20261225.hex` | 72,884 | `b8d1e48e12e4c360` | `USART1` 重映射到 `PB6/PB7`（PWM 舵机口 `3/4`）接蓝牙 |
+| STM32 (USB基线版) | `firmware/car_vision_encoder_20261221.hex` | 72,847 | `7f089203acf2bc80` | 默认 `USART1=PA9/PA10`（USB），逐字节校验 PASS |
 
 > **OpenMV `/flash/` 标志文件机制（`main.py`）**：
 > - 存在 `/flash/field.on` 且不存在 `/flash/movetest.on` → 上电自动运行 `pingpong_pid_drive.py` 捡球主循环。
@@ -79,7 +81,13 @@ pingpong-ball-robot/
 - **编码器**：双前轮正交编码器（`CPR = 4000`，4 倍频，`GPIO_Mode_IN_FLOATING`）：
   - 左前轮 A/B 相：**`PA0 / PA1` → `TIM2`**，`sign_lf = -1`
   - 右前轮 A/B 相：**`PA6 / PA7` → `TIM3`**，`sign_rf = +1`
-- **串口连接**：OpenMV `UART3`（`P4=TX, P5=RX`, `115200 8N1`） ↔ STM32 `USART3`（`PB10/PB11`，与 `USART1` 双向兼容协议）。**仅连 `TX / RX / GND`，禁止接 5V 互连线。**
+- **串口连接**：
+  - **OpenMV**：`UART3`（`P4=TX, P5=RX`, `115200 8N1`） ↔ STM32 `USART3`（`PB10/PB11`，左上角【用户接口】）。**仅连 `TX / RX / GND`，禁止接 5V 互连线。**
+  - **蓝牙模块（`16328A_5.0V`，最新固件默认启用 `USART1_REMAP_PB6_PB7=1`）**：接主板上方 PWM 舵机接口 **`3 / 4`**（`115200 8N1`，与 OpenMV 和 `PA2/PA3` 均完全独立，不影响按 `BOOT` 用 USB 烧录）：
+    - 蓝牙 `RXD` → PWM 舵机口 **`3`** 白针（`PB6 / USART1_TX`）
+    - 蓝牙 `TXD` → PWM 舵机口 **`4`** 白针（`PB7 / USART1_RX`，已配内部上拉 `IPU`）
+    - 蓝牙 `GND` → 黑色 `GND` 针；蓝牙 `VDD` → `5V`（⚠️ **必须确认左下角【PWM 舵机电源切换】跳线帽在 `5V` 档，若在 `VIN` 档 11.1V 严禁直连蓝牙，需改档或从蓝牙/红外口取 `5V`**）。
+    - 如需恢复默认 USB `PA9/PA10` 串口输出，将 `stm32_firmware_project/src/z_usart.h` 中 `USART1_REMAP_PB6_PB7` 改为 `0` 重编译即可。
 
 ### 2.2 通信协议（OpenMV ↔ STM32，115200 8N1）
 1. **62 字节四轮直驱帧（当前主循环主要使用）**：
@@ -123,7 +131,7 @@ pingpong-ball-robot/
      # 若工具链在自定义路径：
      powershell -ExecutionPolicy Bypass -File .\build.ps1 -ToolchainRoot "C:\path\to\arm-toolchain"
      ```
-  3. 生成的新固件位于 `stm32_firmware_project/build/car_vision_encoder_20261221.hex`。
+  3. 生成的新固件位于 `stm32_firmware_project/build/car_vision_encoder_bt_pb67_20261225.hex`。
 - **方式 B（Keil MDK）**：打开 `stm32_firmware_project/Project/` 下工程文件，确保 `USER/z_encoder.c` 与 `USER/z_main.c` 参与编译。
 - **烧录步骤**：**先关 11.1V 电池** → 仅插主板 USB `COM8` → 按住 `BOOT` 进 ISP → 用 FlyMcu / STM32CubeProgrammer 烧录 `.hex` → **拔掉主板 USB 后再开电池**。
 
