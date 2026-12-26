@@ -1,4 +1,6 @@
-﻿# Pingpong Ball Robot — OpenMV Cam H7 Plus + STM32F103C8T6 视觉捡球小车
+> **本分支请先读 [整车联调交接手册](integration/README.md)**。实车已验证视野内连续捡球。自动搜球仍在排查 IMU 通信。下面保留原版说明，原版 OpenMV 与本分支的 STM32 视觉协议不同，请按交接手册配套部署。
+
+# Pingpong Ball Robot — OpenMV Cam H7 Plus + STM32F103C8T6 视觉捡球小车
 
 > **给全新 AI Agent / 队友的完整接手手册（Single Source of Truth）**  
 > 本仓库自包含当前**实车已部署并验证通过**的全部资源：**OpenMV 端代码与 FOMO v5 模型**、**可直接烧录的 STM32 最新 `.hex` 固件**、**可直接编译的完整 STM32 工程**、**153 张纯球馆已标注训练集与训练脚本**、以及 **PC 端离线校验与部署工具**。队友或全新 AI Agent 仅凭本仓库即可完成 OpenMV 调参、STM32 改代码重编译、FOMO 增量补训与离线回归校验。
