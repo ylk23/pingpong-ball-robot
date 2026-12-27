@@ -22,7 +22,9 @@ build/
 *.map
 *.hex
 !firmware/*.hex
+!integration/firmware/*.hex
 !openmv/*.tflite
+!integration/openmv_v2/*.tflite
 
 # OS
 Thumbs.db

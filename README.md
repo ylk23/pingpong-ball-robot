@@ -1,4 +1,6 @@
-> **本分支请先读 [整车联调交接手册](integration/README.md)**。实车已验证视野内连续捡球。自动搜球仍在排查 IMU 通信。下面保留原版说明，原版 OpenMV 与本分支的 STM32 视觉协议不同，请按交接手册配套部署。
+> **【2026-12-27 最新整车全闭环状态】请优先阅读 [整车联调交接手册](integration/README.md) 与 [整车闭环固件说明](integration/stm32_bt_pickup_home/README.md)**。  
+> 实车已全面打通：**手机蓝牙原车方向遥控 + 按钮 1 原地标定起点出发 + OpenMV FOMO v5 视觉追球（`20%` 常转叶轮）+ 红外计满 `10` 球 / 无球 `360°` IMU 自转双条件自动返航 + 回起点自动升降机卸球循环（升 `22s`→顶停 `10s`→降 `27s`）+ 按钮 3 一键回家 + 按钮 4 一键自动升降 + 片内 Flash 掉电黑匣子日志**。  
+> - **最新实车终版 STM32 固件**：[`firmware/bt_pickup_home_v9_10balls.hex`](firmware/bt_pickup_home_v9_10balls.hex)（配套 OpenMV 使用 [`integration/openmv_v2/`](integration/openmv_v2) + [`integration/openmv_led/main.py`](integration/openmv_led/main.py)）。下面同时保留早期单板视觉直驱版归档说明。
 
 # Pingpong Ball Robot — OpenMV Cam H7 Plus + STM32F103C8T6 视觉捡球小车
 
@@ -32,8 +34,14 @@ pingpong-ball-robot/
 │   ├── ball_fomo.tflite                       #   纯球馆 INT8 FOMO v5 模型（部署为 /flash/ball_fomo.tflite）
 │   └── ball_fomo_meta.json                    #   模型网格、类别与验证集指标元数据
 ├── firmware/                                  # STM32F103C8T6 最新实测固件（直接可烧录）
-│   ├── car_vision_encoder_bt_pb67_20261225.hex # 最新：双前轮编码器 + USART1重映射PB6/PB7接蓝牙（72,884 B）
-│   └── car_vision_encoder_20261221.hex        #   基线：双前轮编码器 + 默认PA9/PA10 USB串口（72,847 B）
+│   ├── bt_pickup_home_v9_10balls.hex          # ★最新整车闭环终版：蓝牙遥控+视觉捡球+计满10球/360°无球返航+自动升降卸球（84,007 B）
+│   ├── car_vision_encoder_bt_pb67_20261225.hex # 旧版直驱基线：双前轮编码器 + USART1重映射PB6/PB7接蓝牙（72,884 B）
+│   └── car_vision_encoder_20261221.hex        # 旧版USB基线：双前轮编码器 + 默认PA9/PA10 USB串口（72,847 B）
+├── integration/                               # ★当前主推：OpenMV 二进制协议 + STM32 状态机全模块闭环工程
+│   ├── README.md                              #   整车联调总交接手册与全模块接线表
+│   ├── stm32_bt_pickup_home/                  #   ★最新全功能 STM32 源码、单元测试 (test.ps1) 与一键编译 (build.ps1)
+│   ├── openmv_v2/ & openmv_led/               #   配套 OpenMV FOMO v5 二进制帧 (`AA 55 + CRC16`) 发送端
+│   └── firmware/                              #   各里程碑预编译 `.hex` 与 `SHA256SUMS`
 ├── stm32_firmware_project/                    # 完整可编译 STM32 固件工程（GCC + Keil）
 │   ├── build.ps1                              #   一键 arm-none-eabi-gcc 编译脚本（自动找工具链）
 │   ├── USER/                                  #   核心业务源码（z_main.c, z_encoder.c, car_forward_calibration.c 等）
@@ -65,7 +73,8 @@ pingpong-ball-robot/
 | OpenMV | `/flash/move_test.py` | 11,847 | `72cab52783b8e8ab` | 独立运动标定脚本 |
 | OpenMV | `/flash/ball_fomo.tflite` | 31,600 | `d46af0344f635aa7` | FOMO v5 纯球馆 INT8 模型 |
 | OpenMV | `/flash/field.on` | 0 | — | **空标志文件**：存在时上电自动进入捡球主循环 |
-| STM32 (最新蓝牙版) | `firmware/car_vision_encoder_bt_pb67_20261225.hex` | 72,884 | `b8d1e48e12e4c360` | `USART1` 重映射到 `PB6/PB7`（PWM 舵机口 `3/4`）接蓝牙 |
+| STM32 (★整车闭环终版) | `firmware/bt_pickup_home_v9_10balls.hex` | 84,007 | `a28ce372647cf631` | 蓝牙遥控 + FOMO 捡球 + 计满 10 球 / 360° 无球返航 + 自动升降卸球 + 黑匣子 |
+| STM32 (旧直驱蓝牙版) | `firmware/car_vision_encoder_bt_pb67_20261225.hex` | 72,884 | `b8d1e48e12e4c360` | `USART1` 重映射到 `PB6/PB7`（PWM 舵机口 `3/4`）接蓝牙 |
 | STM32 (USB基线版) | `firmware/car_vision_encoder_20261221.hex` | 72,847 | `7f089203acf2bc80` | 默认 `USART1=PA9/PA10`（USB），逐字节校验 PASS |
 
 > **OpenMV `/flash/` 标志文件机制（`main.py`）**：
